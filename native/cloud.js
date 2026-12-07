@@ -37,6 +37,8 @@ function createCloud() {
   // случайная расположение облака по вертикали
   cloud.style.top = `${getRandomIntInclusive(30, 70)}%`
 
+  cloud.alt = ""
+
   return cloud
 }
 
