@@ -1,13 +1,29 @@
 @font-face {
-  font-family: 'Unbounded';
-  src: url('assets/fonts/Unbounded-VariableFont_wght.woff2') format('woff2');
-  font-weight: 100 900;
+  font-family: 'Spotify Mix';
+  src: url('assets/fonts/SpotifyMix-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Spotify Mix';
+  src: url('assets/fonts/SpotifyMix-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Spotify Mix';
+  src: url('assets/fonts/SpotifyMix-Black.woff2') format('woff2');
+  font-weight: 900;
   font-style: normal;
   font-display: swap;
 }
 
 body {
-  font-family: 'Unbounded', sans-serif;
+  font-family: 'Spotify Mix', sans-serif;
   margin: 0;
   padding: 0;
   background-color: var(--bg);
