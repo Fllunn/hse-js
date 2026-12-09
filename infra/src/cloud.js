@@ -18,7 +18,7 @@ function getRandomIntInclusive(min, max) {
 // получаем путь до случайной картинки облака
 function randomSrcCloud() {
   const num = getRandomIntInclusive(1, 4)
-  return `public/icons/cloud/cloud${num}.png`
+  return `/icons/cloud/cloud${num}.png`
 }
 
 function createCloud() {

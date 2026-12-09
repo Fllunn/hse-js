@@ -2,6 +2,7 @@ const loginForm = document.getElementById("login-form")
 const emailInput = document.getElementById("email")
 const emailError = document.getElementById("email-error")
 const passwordError = document.getElementById("password-error")
+const passwordInput = document.getElementById("password")
 
 // данные которые форма будет считать как верный аккаунт
 const EMAIL = "example@gmail.com"
