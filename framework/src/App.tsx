@@ -1,6 +1,7 @@
 import { LoginForm } from "./components/LoginForm"
 import { SocialButton } from "./components/SocialButton"
 import { ThemeButton } from "./components/ThemeButton"
+import { Footer } from "./components/Footer"
 
 export const App = () => {
   return (
@@ -40,6 +41,8 @@ export const App = () => {
           </p>
         </section>
       </main>
+
+      <Footer />
     </>
   )
 }
