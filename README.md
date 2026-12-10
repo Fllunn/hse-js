@@ -22,6 +22,86 @@ git clone https://github.com/Fllunn/hse-js
 
 2. Открыть файл [native/index.html](native/index.html) в браузере
 
+### infra
+
+1. Склонировать репозиторий
+
+```bash
+git clone https://github.com/Fllunn/hse-js
+```
+
+2. Перейти в папку infra
+
+```bash
+cd hse-js/infra
+```
+
+3. Поставить нужную версию node, записана в .nvmrc
+
+Через fnm
+
+```bash
+fnm install
+fnm use
+```
+
+Либо через nvm
+
+```bash
+nvm install
+nvm use
+```
+
+4. Включить yarn
+
+```bash
+corepack enable
+```
+
+5. Установить зависимости
+
+```bash
+yarn install
+```
+
+6. Запустить проект и открыть по ссылке которую дадут
+
+```bash
+yarn dev
+```
+
+Дополнительные команды в проекте:
+
+Сборка проекта: 
+```bash
+yarn build
+```
+
+Проверка типов:
+```bash
+yarn typecheck
+```
+
+Проверка с линтером:
+```bash
+yarn lint
+```
+
+Фикс линтером:
+```bash
+yarn lint:fix
+```
+
+Форматирование кода:
+```bash
+yarn format
+```
+
+Запуск тестов:
+```bash
+yarn test
+```
+
 ## Дополнительные штуки в проекте
 
 ### Облака
