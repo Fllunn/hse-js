@@ -1,7 +1,7 @@
-const footer = document.querySelector('footer');
+const footer = document.querySelector("footer")
 
 // создаем див для облаков
-const clouds = document.createElement('div')
+const clouds = document.createElement("div")
 
 footer?.append(clouds)
 
@@ -22,11 +22,11 @@ function randomSrcCloud() {
 }
 
 function createCloud() {
-  const cloud = document.createElement('img')
-  
+  const cloud = document.createElement("img")
+
   cloud.src = randomSrcCloud()
   cloud.draggable = false
-  cloud.classList.add('cloud-icon')
+  cloud.classList.add("cloud-icon")
 
   // случайная ширина облака
   cloud.style.width = `${getRandomIntInclusive(64, 128)}px`

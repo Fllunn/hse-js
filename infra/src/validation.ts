@@ -1,7 +1,11 @@
 const loginForm = document.getElementById("login-form") as HTMLFormElement
 const emailInput = document.getElementById("email") as HTMLInputElement
-const emailError = document.getElementById("email-error") as HTMLParagraphElement
-const passwordError = document.getElementById("password-error") as HTMLParagraphElement
+const emailError = document.getElementById(
+  "email-error",
+) as HTMLParagraphElement
+const passwordError = document.getElementById(
+  "password-error",
+) as HTMLParagraphElement
 const passwordInput = document.getElementById("password") as HTMLInputElement
 
 // данные которые форма будет считать как верный аккаунт
@@ -21,8 +25,7 @@ type LoginForm = {
 const validateEmail = (email: string) => {
   if (email === "") {
     return "Введите адрес почты"
-  }
-  else if (!emailRegex.test(email)) {
+  } else if (!emailRegex.test(email)) {
     return "Введите корректный адрес почты"
   }
 
@@ -32,8 +35,7 @@ const validateEmail = (email: string) => {
 const validatePassword = (password: string) => {
   if (password === "") {
     return "Введите пароль"
-  }
-  else if (password.length < MIN_PASSWORD_LENGTH) {
+  } else if (password.length < MIN_PASSWORD_LENGTH) {
     return `Пароль должен быть не менее ${MIN_PASSWORD_LENGTH} символов`
   }
 
@@ -49,7 +51,7 @@ function saveEmail(email: string) {
   }
 }
 
-function login({email, password}: LoginForm) {
+function login({ email, password }: LoginForm) {
   if (email === EMAIL && password === PASSWORD) {
     saveEmail(email)
 
@@ -90,7 +92,7 @@ function handleSubmit(event: SubmitEvent) {
   }
 
   // входим в аккаунт
-  login({email, password})
+  login({ email, password })
 }
 
 loginForm.addEventListener("submit", handleSubmit)

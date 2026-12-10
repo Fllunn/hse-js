@@ -1,29 +1,29 @@
 @font-face {
-  font-family: 'Spotify Mix';
-  src: url('assets/fonts/SpotifyMix-Regular.woff2') format('woff2');
+  font-family: "Spotify Mix";
+  src: url("assets/fonts/SpotifyMix-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Spotify Mix';
-  src: url('assets/fonts/SpotifyMix-Bold.woff2') format('woff2');
+  font-family: "Spotify Mix";
+  src: url("assets/fonts/SpotifyMix-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Spotify Mix';
-  src: url('assets/fonts/SpotifyMix-Black.woff2') format('woff2');
+  font-family: "Spotify Mix";
+  src: url("assets/fonts/SpotifyMix-Black.woff2") format("woff2");
   font-weight: 900;
   font-style: normal;
   font-display: swap;
 }
 
 body {
-  font-family: 'Spotify Mix', sans-serif;
+  font-family: "Spotify Mix", sans-serif;
   margin: 0;
   padding: 0;
   background-color: var(--bg);
@@ -58,7 +58,9 @@ body {
 }
 
 /* при смене темы меняем цвета у иконок и кнопок */
-.dark .button-theme img, .dark #apple-button img, .dark .button-password img {
+.dark .button-theme img,
+.dark #apple-button img,
+.dark .button-password img {
   filter: invert(1);
 }
 
@@ -243,14 +245,16 @@ input:focus-visible {
 
 /* на маленьких телефонах меньше размер текста в кнопках */
 @media (max-width: 374px) {
-  .button-login, .button-socials {
+  .button-login,
+  .button-socials {
     font-size: 14px;
   }
 }
 
 /* на компьютерах увеличиваем размер текста в инпуте и label */
 @media (min-width: 1024px) {
-  input, label {
+  input,
+  label {
     font-size: 18px;
   }
 }

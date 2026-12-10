@@ -4,8 +4,12 @@ const app = document.documentElement
 const themeIcon = themeToggle.querySelector("img") as HTMLImageElement
 
 const passwordInput = document.getElementById("password") as HTMLInputElement
-const passwordButton = document.querySelector(".button-password") as HTMLButtonElement
-const passwordIcon = document.querySelector(".button-password img") as HTMLImageElement
+const passwordButton = document.querySelector(
+  ".button-password",
+) as HTMLButtonElement
+const passwordIcon = document.querySelector(
+  ".button-password img",
+) as HTMLImageElement
 
 // проверяем последнюю выбранную пользователем тему
 function chosenTheme() {
@@ -13,9 +17,7 @@ function chosenTheme() {
     app.classList.add("dark")
 
     themeIcon.src = "/icons/white-balance-sunny.svg"
-  }
-
-  else if (localStorage.getItem("theme") === "light") {
+  } else if (localStorage.getItem("theme") === "light") {
     app.classList.add("light")
   }
 }
@@ -45,7 +47,7 @@ function changePasswordType() {
     passwordInput.type = "text"
     passwordIcon.src = "/icons/eye-off.svg"
   }
-  // если сейчас тип текст то меняем на пароль 
+  // если сейчас тип текст то меняем на пароль
   else {
     passwordInput.type = "password"
     passwordIcon.src = "/icons/eye.svg"
