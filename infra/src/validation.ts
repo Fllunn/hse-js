@@ -1,3 +1,5 @@
+import { validateEmail, validatePassword } from "./validate"
+
 const loginForm = document.getElementById("login-form") as HTMLFormElement
 const emailInput = document.getElementById("email") as HTMLInputElement
 const emailError = document.getElementById(
@@ -12,34 +14,11 @@ const passwordInput = document.getElementById("password") as HTMLInputElement
 const EMAIL = "example@gmail.com"
 const PASSWORD = "12345678"
 
-const emailRegex = /^\S+@\S+\.\S+$/
-const MIN_PASSWORD_LENGTH = 8
-
 const rememberCheckbox = document.getElementById("remember") as HTMLInputElement
 
 type LoginForm = {
   email: string
   password: string
-}
-
-const validateEmail = (email: string) => {
-  if (email === "") {
-    return "Введите адрес почты"
-  } else if (!emailRegex.test(email)) {
-    return "Введите корректный адрес почты"
-  }
-
-  return ""
-}
-
-const validatePassword = (password: string) => {
-  if (password === "") {
-    return "Введите пароль"
-  } else if (password.length < MIN_PASSWORD_LENGTH) {
-    return `Пароль должен быть не менее ${MIN_PASSWORD_LENGTH} символов`
-  }
-
-  return ""
 }
 
 // если стоит галочка запомнить меня то сохраняем почту в localstorage
