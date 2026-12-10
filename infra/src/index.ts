@@ -1,11 +1,11 @@
-const themeToggle = document.getElementById("theme-toggle")
+const themeToggle = document.getElementById("theme-toggle") as HTMLButtonElement
 
 const app = document.documentElement
-const themeIcon = themeToggle.querySelector("img")
+const themeIcon = themeToggle.querySelector("img") as HTMLImageElement
 
-const passwordInput = document.getElementById("password")
-const passwordButton = document.querySelector(".button-password")
-const passwordIcon = document.querySelector(".button-password img")
+const passwordInput = document.getElementById("password") as HTMLInputElement
+const passwordButton = document.querySelector(".button-password") as HTMLButtonElement
+const passwordIcon = document.querySelector(".button-password img") as HTMLImageElement
 
 // проверяем последнюю выбранную пользователем тему
 function chosenTheme() {
@@ -25,7 +25,6 @@ const themeChange = () => {
   if (!app.classList.contains("dark")) {
     app.classList.remove("light")
     app.classList.add("dark")
-    localStorage.removeItem("theme", "light")
     localStorage.setItem("theme", "dark")
 
     // смена картинки
@@ -33,7 +32,6 @@ const themeChange = () => {
   } else {
     app.classList.remove("dark")
     app.classList.add("light")
-    localStorage.removeItem("theme", "dark")
     localStorage.setItem("theme", "light")
 
     // смена картинки

@@ -3,13 +3,13 @@ const footer = document.querySelector('footer');
 // создаем див для облаков
 const clouds = document.createElement('div')
 
-footer.append(clouds)
+footer?.append(clouds)
 
 // ширина окна
 const windowInnerWidth = window.innerWidth
 
 // случайное целое число в [min, max]
-function getRandomIntInclusive(min, max) {
+function getRandomIntInclusive(min: number, max: number) {
   min = Math.ceil(min)
   max = Math.floor(max)
   return Math.floor(Math.random() * (max - min + 1) + min)

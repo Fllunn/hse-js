@@ -1,8 +1,8 @@
-const loginForm = document.getElementById("login-form")
-const emailInput = document.getElementById("email")
-const emailError = document.getElementById("email-error")
-const passwordError = document.getElementById("password-error")
-const passwordInput = document.getElementById("password")
+const loginForm = document.getElementById("login-form") as HTMLFormElement
+const emailInput = document.getElementById("email") as HTMLInputElement
+const emailError = document.getElementById("email-error") as HTMLParagraphElement
+const passwordError = document.getElementById("password-error") as HTMLParagraphElement
+const passwordInput = document.getElementById("password") as HTMLInputElement
 
 // данные которые форма будет считать как верный аккаунт
 const EMAIL = "example@gmail.com"
@@ -11,9 +11,14 @@ const PASSWORD = "12345678"
 const emailRegex = /^\S+@\S+\.\S+$/
 const MIN_PASSWORD_LENGTH = 8
 
-const rememberCheckbox = document.getElementById("remember")
+const rememberCheckbox = document.getElementById("remember") as HTMLInputElement
 
-const validateEmail = (email) => {
+type LoginForm = {
+  email: string
+  password: string
+}
+
+const validateEmail = (email: string) => {
   if (email === "") {
     return "Введите адрес почты"
   }
@@ -24,7 +29,7 @@ const validateEmail = (email) => {
   return ""
 }
 
-const validatePassword = (password) => {
+const validatePassword = (password: string) => {
   if (password === "") {
     return "Введите пароль"
   }
@@ -36,7 +41,7 @@ const validatePassword = (password) => {
 }
 
 // если стоит галочка запомнить меня то сохраняем почту в localstorage
-function saveEmail(email) {
+function saveEmail(email: string) {
   if (rememberCheckbox.checked) {
     localStorage.setItem("email", email)
   } else {
@@ -44,7 +49,7 @@ function saveEmail(email) {
   }
 }
 
-function login(email, password) {
+function login({email, password}: LoginForm) {
   if (email === EMAIL && password === PASSWORD) {
     saveEmail(email)
 
@@ -64,7 +69,7 @@ function loadEmail() {
   }
 }
 
-function handleSubmit(event) {
+function handleSubmit(event: SubmitEvent) {
   event.preventDefault()
 
   // входные данные
@@ -85,7 +90,7 @@ function handleSubmit(event) {
   }
 
   // входим в аккаунт
-  login(email, password)
+  login({email, password})
 }
 
 loginForm.addEventListener("submit", handleSubmit)
